@@ -15,29 +15,29 @@ class Rgx < Formula
   desc "Search inside everything: PDFs, Office documents, archives, 3D models, checkpoints, databases, e-mail"
   homepage "https://github.com/danalec/rgx"
   license "Apache-2.0"
-  version "0.1.17"
+  version "0.1.18"
 
   on_macos do
     on_arm do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.17/rgx-v0.1.17-aarch64-macos.tar.gz"
-      sha256 "10c0911397161b6f267e6c595acd7d0a7af991e856541fc19eb3f70092601c33"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.18/rgx-v0.1.18-aarch64-macos.tar.gz"
+      sha256 "b65329f14507f4be4d7cd15a29d5215b72014741887dabb8e37e655a584983db"
     end
 
     on_intel do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.17/rgx-v0.1.17-x86_64-macos.tar.gz"
-      sha256 "f5c63e01f2e4e85c467077d8b79edd3b1c5956306736f34aa9ab64137fd99e16"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.18/rgx-v0.1.18-x86_64-macos.tar.gz"
+      sha256 "9907eebec18982d2f24fb2bb6891a59c451edf609aa15f8d529d0652e6d7dde4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.17/rgx-v0.1.17-aarch64-linux.tar.gz"
-      sha256 "ca283f014a38a32bd5b53d1883a45fe04db9f1ce2dcc6c133c92bb396bb79464"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.18/rgx-v0.1.18-aarch64-linux.tar.gz"
+      sha256 "10952fec9ff3dff756db9c7ff70aa0c7cb7cfa207022351d881a2428ba40e5aa"
     end
 
     on_intel do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.17/rgx-v0.1.17-x86_64-linux-gnu.tar.gz"
-      sha256 "b3410bb95f12af2d39085b9126a46a2f2006eec9e5ac1037c0e878882d647b3e"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.1.18/rgx-v0.1.18-x86_64-linux-gnu.tar.gz"
+      sha256 "86778c66e4bafca99301d40f11f22a62dbd6ec1b5250a604e0d34dd7ae787273"
     end
   end
 
