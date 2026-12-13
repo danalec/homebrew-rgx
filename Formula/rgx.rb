@@ -15,29 +15,29 @@ class Rgx < Formula
   desc "Search inside everything: PDFs, Office documents, archives, 3D models, checkpoints, databases, e-mail"
   homepage "https://github.com/danalec/rgx"
   license "Apache-2.0"
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.1/rgx-v0.3.1-aarch64-macos.tar.gz"
-      sha256 "e3b7350e193f49551ad8c17668174a769323b84984f1a039bf821e93092095ba"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.2/rgx-v0.3.2-aarch64-macos.tar.gz"
+      sha256 "b7e049d9390db482333deae452a80758ac7f87578529f8a230a6d9035e2c7f54"
     end
 
     on_intel do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.1/rgx-v0.3.1-x86_64-macos.tar.gz"
-      sha256 "46908e4a669972af59064d47c384051432e8c8a31e2443105c2473f4d7bb81b4"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.2/rgx-v0.3.2-x86_64-macos.tar.gz"
+      sha256 "1cbb8197111702e054535bd828036310bde187a2090d75379d506cea62fb3503"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.1/rgx-v0.3.1-aarch64-linux.tar.gz"
-      sha256 "df14a22e38862011382c555f55aafd3bc1ac16532703e99f90e0dec521931226"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.2/rgx-v0.3.2-aarch64-linux.tar.gz"
+      sha256 "65cc6f57d0be3935dce2a3cafb54540430456d7dcd07515df419e67d52d9275c"
     end
 
     on_intel do
-      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.1/rgx-v0.3.1-x86_64-linux-gnu.tar.gz"
-      sha256 "a6e9dd17762768b2ab49729758143980a1c7e9cb05857f14a83334f3fc5b009d"
+      url "https://github.com/danalec/rgx/releases/download/rgx-v0.3.2/rgx-v0.3.2-x86_64-linux-gnu.tar.gz"
+      sha256 "ce38712e1edda72b18f5f4f3f2203c7ca326204e68eb7b969960571452740ca8"
     end
   end
 
@@ -51,6 +51,7 @@ class Rgx < Formula
     raise "no rgx binary in the archive" if binary.nil?
 
     bin.install binary => "rgx"
+    generate_completions_from_executable(bin/"rgx", "--completions")
   end
 
   test do
